@@ -1,0 +1,12 @@
+@font-face{font-family:Grenze;src:url('./001-christmas-cryptid-creator/assets/grenzegotisch-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Fell;src:url('./001-christmas-cryptid-creator/assets/imfellenglish-normal.woff2') format('woff2');font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#101f17;color:#f2dab2;font:1.15rem/1.45 Fell,Georgia,serif}
+header{padding:34px 18px 24px;text-align:center;background:radial-gradient(ellipse at top,#363721,transparent 70%)}
+h1,h2,p{margin:0}h1,h2{font-family:Grenze,Georgia,serif;font-weight:600}h1{font-size:clamp(3rem,8vw,6.5rem);line-height:1;text-wrap:balance;margin:.12em 0}
+a{color:inherit}a:focus-visible{outline:3px solid #f3c472;outline-offset:4px}
+main{width:min(100% - 32px,940px);margin:auto;padding-bottom:34px}
+.door{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;color:#f4dfb9;background:#4c2427;border:4px double #af8055;box-shadow:0 9px 24px #0006;text-decoration:none}
+.door:hover{background:#663035}.door img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.door div{padding:20px}.door h2{font-size:clamp(2.2rem,5vw,3.6rem);line-height:.97;margin:.15em 0}.door div>span{font:600 .75rem Georgia,serif;letter-spacing:.17em;color:#ebbd8c}.door p{text-decoration:underline;text-underline-offset:4px}
+.upcoming{font-size:2rem;margin:20px 0 6px}.planned{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}.planned li{padding:8px 10px;border:1px solid #927149;background:#202b21}.planned span{color:#e4bb86;margin-right:10px;font-size:.85rem}.reserved{margin-top:10px;color:#d6bc93}
+@media(max-width:570px){.door,.planned{grid-template-columns:1fr}header{padding-top:24px}}
