@@ -1,0 +1,576 @@
+{
+  "version": 1,
+  "format": "slopmas-cryptid-art-catalog",
+  "plates": [
+    {
+      "family": "hoof",
+      "file": "sources/hoof-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "a65010ec125794d6dca4715a02a262b171ea4b687173c6de97aa2b1622532509"
+    },
+    {
+      "family": "sprite",
+      "file": "sources/sprite-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "7ca6478d869c80a4cb9aade77352e13035c3456dc1f4030b057281de0bff16bf"
+    },
+    {
+      "family": "moth",
+      "file": "sources/moth-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "251046e8468e79d7c8ee1c68fd2a5c85ae1d9dce0154f08b58709eb49af6ded5"
+    },
+    {
+      "family": "crumb",
+      "file": "sources/crumb-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "f13e3c610c5df1e58e7ebfe79bb465e9ebf709b95a1d0b91e3867bb403e5c7e2"
+    },
+    {
+      "family": "hare",
+      "file": "sources/hare-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "eb034ff164f886dfac14ecc5405001b2e54eead33960b264cee1a2d56ef67ae0"
+    },
+    {
+      "family": "wing",
+      "file": "sources/wing-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "08f5e35a4651bcf7f07f5270a6896fb7fd102a45cbc44150b2697b39a698685f"
+    },
+    {
+      "family": "creep",
+      "file": "sources/creep-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e18b3b15cd3bab4f99081e0ae8975dd940feecaf49cbe2c9d599ef4c1e638fc5"
+    },
+    {
+      "family": "coil",
+      "file": "sources/coil-plate.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c0a2f99f4b3486770abde43d4c89e06782d425b09ac759bd246d50821387c620"
+    }
+  ],
+  "entries": [
+    {
+      "id": "cryptid-hoof-01",
+      "family": "hoof",
+      "portrait": "hoof-1",
+      "file": "originals/cryptid-hoof-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hoof-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "6aaf8fa430932965af0aca610efde589809263488e21b59d947b13c9097636dd"
+    },
+    {
+      "id": "cryptid-hoof-02",
+      "family": "hoof",
+      "portrait": "hoof-2",
+      "file": "originals/cryptid-hoof-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hoof-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "fa2da5d759cde6936393a2dc200ccbd7c5243c0b73cf6e138e3e8a6ac1860889"
+    },
+    {
+      "id": "cryptid-hoof-03",
+      "family": "hoof",
+      "portrait": "hoof-3",
+      "file": "originals/cryptid-hoof-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hoof-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "65e68237bbd0723d191fe009451e03c524e9ab44afb2eaffb836445e0b5deea4"
+    },
+    {
+      "id": "cryptid-hoof-04",
+      "family": "hoof",
+      "portrait": "hoof-4",
+      "file": "originals/cryptid-hoof-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hoof-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "7b4946d0340c003c76f850ea530bad4538da07672d936ffee46d56a114a4790a"
+    },
+    {
+      "id": "cryptid-sprite-01",
+      "family": "sprite",
+      "portrait": "sprite-1",
+      "file": "originals/cryptid-sprite-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/sprite-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "61e86a30803fa7d4e1abad5da9925620576036cbb52984ec99ccb14bc6bc843f"
+    },
+    {
+      "id": "cryptid-sprite-02",
+      "family": "sprite",
+      "portrait": "sprite-2",
+      "file": "originals/cryptid-sprite-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/sprite-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "ca2788200de95a6a0a575b7b785b362f8b76e300117f7ad46a2a54763b32298c"
+    },
+    {
+      "id": "cryptid-sprite-03",
+      "family": "sprite",
+      "portrait": "sprite-3",
+      "file": "originals/cryptid-sprite-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/sprite-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "289572db00f929eb8e15474c64f051ba62a42fc43612b71f7824adca514c62a6"
+    },
+    {
+      "id": "cryptid-sprite-04",
+      "family": "sprite",
+      "portrait": "sprite-4",
+      "file": "originals/cryptid-sprite-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/sprite-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "92b8c3d97771e193c3a8193cff9d03614cacb5b25434e7afd0da73890e258757"
+    },
+    {
+      "id": "cryptid-moth-01",
+      "family": "moth",
+      "portrait": "moth-1",
+      "file": "originals/cryptid-moth-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/moth-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "0048fa40c32768351531484397e2adbcb253ecb169ea9457f2b7db4947b89b25"
+    },
+    {
+      "id": "cryptid-moth-02",
+      "family": "moth",
+      "portrait": "moth-2",
+      "file": "originals/cryptid-moth-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/moth-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "257e8c5c7f5b31cfae00870b93cb85c71fa331c126bda2c0e8f4798354360a2e"
+    },
+    {
+      "id": "cryptid-moth-03",
+      "family": "moth",
+      "portrait": "moth-3",
+      "file": "originals/cryptid-moth-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/moth-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "aebf80b539576b7e2c29c91ae52bf736e25d0f71e798057e115cea3c585c0114"
+    },
+    {
+      "id": "cryptid-moth-04",
+      "family": "moth",
+      "portrait": "moth-4",
+      "file": "originals/cryptid-moth-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/moth-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "74cf25e728058800de52aa5c68fcbc91bd1c43fec65ef9f4f621168a777ee15b"
+    },
+    {
+      "id": "cryptid-crumb-01",
+      "family": "crumb",
+      "portrait": "crumb-1",
+      "file": "originals/cryptid-crumb-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/crumb-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "fc9febfe9c335551390f44fa815df5b1a4a3b03ae95c46004fd9ac71548ee726"
+    },
+    {
+      "id": "cryptid-crumb-02",
+      "family": "crumb",
+      "portrait": "crumb-2",
+      "file": "originals/cryptid-crumb-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/crumb-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "1b4fd9e5a9618d532f967985435e2af132de3ae70580c7c1bac6abf75c6115e3"
+    },
+    {
+      "id": "cryptid-crumb-03",
+      "family": "crumb",
+      "portrait": "crumb-3",
+      "file": "originals/cryptid-crumb-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/crumb-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "46e9410a9945df30f41becec82c25470e724c6ce438aae2cdd7ff6dea13a2928"
+    },
+    {
+      "id": "cryptid-crumb-04",
+      "family": "crumb",
+      "portrait": "crumb-4",
+      "file": "originals/cryptid-crumb-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/crumb-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "4861c34c4bca7fa6b678040b7e03227c6e082c9fb480871b3b9238244ce92087"
+    },
+    {
+      "id": "cryptid-hare-01",
+      "family": "hare",
+      "portrait": "hare-1",
+      "file": "originals/cryptid-hare-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hare-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "d5255e419e81fa7ba4711398f26758027745a8acc82961fe79befa3198f7bb56"
+    },
+    {
+      "id": "cryptid-hare-02",
+      "family": "hare",
+      "portrait": "hare-2",
+      "file": "originals/cryptid-hare-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hare-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "ef74151561b3bb8defe1b88fcec04b5b8fb116b5c86ed0ec07e8a604d168f1b4"
+    },
+    {
+      "id": "cryptid-hare-03",
+      "family": "hare",
+      "portrait": "hare-3",
+      "file": "originals/cryptid-hare-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hare-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "09ebe2a7ec88522a48036c8665aff49933d8109872c38a104a51e88a8ffbfdff"
+    },
+    {
+      "id": "cryptid-hare-04",
+      "family": "hare",
+      "portrait": "hare-4",
+      "file": "originals/cryptid-hare-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/hare-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "6d525875be4ec87d8d3fb627b2ed59d0cbecbc90278f6ee7bf52f0f2ec0140d9"
+    },
+    {
+      "id": "cryptid-wing-01",
+      "family": "wing",
+      "portrait": "wing-1",
+      "file": "originals/cryptid-wing-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/wing-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "6b7a2c556f434f13b6ada50b345c7a760b3b05a6d2195cdaa91eaee3242d49d8"
+    },
+    {
+      "id": "cryptid-wing-02",
+      "family": "wing",
+      "portrait": "wing-2",
+      "file": "originals/cryptid-wing-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/wing-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "530e57d5634bf8ee30aed54c3fb1d3012d20c6260d1b844e6b67211b2969c786"
+    },
+    {
+      "id": "cryptid-wing-03",
+      "family": "wing",
+      "portrait": "wing-3",
+      "file": "originals/cryptid-wing-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/wing-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "ea6b2e23df14f98f4e24d6c34b0f306c8b06859ad4b60ca7dd31a2220d64619a"
+    },
+    {
+      "id": "cryptid-wing-04",
+      "family": "wing",
+      "portrait": "wing-4",
+      "file": "originals/cryptid-wing-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/wing-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "b1f1c90a662db2b4520f848729edec2550a5876a5e3febd2c109b648325ae928"
+    },
+    {
+      "id": "cryptid-creep-01",
+      "family": "creep",
+      "portrait": "creep-1",
+      "file": "originals/cryptid-creep-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/creep-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "c4b1fa14d29ccd181efd340d600c2632f07f4f441a57c5a0872bf504784a767f"
+    },
+    {
+      "id": "cryptid-creep-02",
+      "family": "creep",
+      "portrait": "creep-2",
+      "file": "originals/cryptid-creep-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/creep-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "5a1480c31a32658894760b5bc0ac1882dabb08ed5791e9ab2f0d1a32c535cefc"
+    },
+    {
+      "id": "cryptid-creep-03",
+      "family": "creep",
+      "portrait": "creep-3",
+      "file": "originals/cryptid-creep-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/creep-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "634934b8e76d19df53a58e2ebe390dc5584441b049c30d524d46b62b6dee5ce2"
+    },
+    {
+      "id": "cryptid-creep-04",
+      "family": "creep",
+      "portrait": "creep-4",
+      "file": "originals/cryptid-creep-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/creep-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "cb2e97f7b881c31b0bed80e9c7a1992b7b500500e71d3f641fcbf958dea9b435"
+    },
+    {
+      "id": "cryptid-coil-01",
+      "family": "coil",
+      "portrait": "coil-1",
+      "file": "originals/cryptid-coil-01.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/coil-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "77177239f0ae2093a8630b1d9a2ce9a0091c86635080cb0235de80535ea2daf0"
+    },
+    {
+      "id": "cryptid-coil-02",
+      "family": "coil",
+      "portrait": "coil-2",
+      "file": "originals/cryptid-coil-02.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/coil-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "2f72d5a2602686a9a1e5bb3dc7cf09c9d0ccef2f338d7a189712992eacdd53d8"
+    },
+    {
+      "id": "cryptid-coil-03",
+      "family": "coil",
+      "portrait": "coil-3",
+      "file": "originals/cryptid-coil-03.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/coil-plate.png",
+      "crop": {
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "f15cadfa70368834f0065b103d1fe923ac607774d0ec46dcd6e2248b760e8163"
+    },
+    {
+      "id": "cryptid-coil-04",
+      "family": "coil",
+      "portrait": "coil-4",
+      "file": "originals/cryptid-coil-04.png",
+      "width": 627,
+      "height": 627,
+      "source": "sources/coil-plate.png",
+      "crop": {
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
+      },
+      "sha256": "fd9e798ee4d5c0162e5a3db435a212c51d53480c97137272eec12d2a75dbc66c"
+    }
+  ]
+}
