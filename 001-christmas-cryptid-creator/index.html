@@ -26,6 +26,7 @@
     <div class="actions" aria-label="Cryptid controls">
       <button class="button primary" id="random" type="button"><span aria-hidden="true">✦</span> Generate Random Cryptid</button>
       <button class="button secondary" id="customize" type="button" aria-expanded="false" aria-controls="customizer"><span aria-hidden="true">✦</span> Customize</button>
+      <button class="button secondary" id="open-collection" type="button">My Cryptid Collection</button>
     </div>
     <noscript><p class="fallback">Enable JavaScript to open the registry. Everything runs in your browser.</p></noscript>
     <form id="customizer" hidden>
@@ -75,11 +76,27 @@
         <section class="entry"><h3>Eyewitness account</h3><blockquote id="witness"></blockquote></section>
         <section class="entry"><h3>Containment procedures</h3><p id="protocol"></p></section>
         <div class="report-actions">
+          <button class="button ink" id="save-cryptid" type="button">Save to Collection</button>
           <button class="button ink" id="download" type="button">↓ Download Report</button>
           <button class="button ink" id="print" type="button">Print / Save PDF</button>
         </div>
+        <p class="collection-feedback" id="collection-feedback" role="status"></p>
       </section>
     </article>
+    <dialog class="collection" id="collection" aria-labelledby="collection-title">
+      <div class="collection-header">
+        <h2 id="collection-title" tabindex="-1">My Cryptid Collection</h2>
+        <button class="button ink" id="close-collection" type="button">Close</button>
+      </div>
+      <p class="collection-intro">Stored in this browser. Export a backup to move your collection to another device.</p>
+      <div class="collection-tools">
+        <button class="button ink" id="export-collection" type="button">Export backup</button>
+        <button class="button ink" id="choose-import" type="button">Import backup</button>
+        <input id="import-collection" type="file" accept=".json,application/json" hidden>
+      </div>
+      <p class="collection-feedback" id="collection-notice" role="status"></p>
+      <div id="collection-content"></div>
+    </dialog>
     <p id="status" class="sr-only" role="status" aria-atomic="true"></p>
   </main>
   <footer><div aria-hidden="true">❧ ✦ ❧</div><p>North Pole Archives · Fictional holiday folklore</p></footer>

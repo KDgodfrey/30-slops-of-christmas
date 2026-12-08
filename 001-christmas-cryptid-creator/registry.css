@@ -123,3 +123,28 @@ footer div{color:#cda06a}
   .facts dd,.entry p,.entry blockquote,figcaption{font-size:10pt}
   meter{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+.collection{color-scheme:light;color:var(--ink);background:#efdbad url('./assets/single-page.webp') center/100% 100%;border:4px double #865a42;border-radius:4px;box-shadow:0 15px 50px #000a;width:min(92vw,860px);max-height:90dvh;padding:clamp(14px,3.5vw,36px);max-width:none}
+.collection::backdrop{background:#0e1714c9}
+.collection-header,.collection-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.collection-header{justify-content:space-between}
+.collection h2,.collection h3{font:600 clamp(1.8rem,4vw,3rem)/1 var(--heading);color:#60252c}
+.collection h4{font:600 .8rem var(--caps);color:#60252c;margin:12px 0 3px}
+.collection .button{font-size:.72rem;text-decoration:none}
+.collection :focus-visible{outline-color:#762730}
+.collection-intro{margin:.55rem 0;font-size:.99rem}
+.collection-feedback{margin-top:5px;color:#60252c;font-size:.92rem}
+.collection-feedback:empty{display:none}
+#collection-content{margin-top:12px}
+.collection-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:9px}
+.collection-card{display:flex;min-width:0;flex-direction:column;justify-content:flex-start;font-size:.84rem;text-transform:none;text-align:center;padding:8px;overflow-wrap:anywhere}
+.collection-card img{width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply}
+.collection-card small{color:#623a28}
+.collection-profile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start;margin:12px 0}
+.collection-profile .artwork{margin:0}
+.collection-profile dl{padding:8px 0;border-block:1px solid #a88360;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.95rem}
+.collection-profile dt{color:#60252c;font-weight:bold}
+.collection-profile p{font-size:1rem}
+.collection-confirm{margin-top:8px;padding:6px;border:1px solid #875249}
+@media(max-width:570px){.collection-profile{grid-template-columns:1fr}.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.collection{display:none!important}}
