@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101d16">
+  <meta name="description" content="Open the North Pole’s classified files. Invent a spooky Christmas cryptid and take home its illustrated dossier.">
+  <meta property="og:title" content="Christmas Cryptid Creator">
+  <meta property="og:description" content="Open the North Pole’s classified files. Invent a spooky Christmas cryptid and take home its illustrated dossier.">
+  <meta property="og:type" content="website">
+  <title>Christmas Cryptid Creator · Bureau of Unexplained Festivities</title>
+  <link rel="icon" href="./assets/star.webp">
+  <link rel="stylesheet" href="./registry.css">
+  <script src="./registry.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#dossier">Skip to the dossier</a>
+  <header class="masthead">
+    <a class="series" href="../index.html">The 30 Slops of Christmas <span aria-hidden="true">/</span> <span>001</span></a>
+    <div class="agency"><span aria-hidden="true">✦</span> Bureau of Unexplained Festivities <span aria-hidden="true">✦</span></div>
+    <h1>Christmas Cryptid Creator</h1>
+    <div class="divider" aria-hidden="true"><span></span> ❧ ✦ ❧ <span></span></div>
+    <p>Classify the creatures Santa refuses to discuss.</p>
+  </header>
+  <main>
+    <div class="actions" aria-label="Cryptid controls">
+      <button class="button primary" id="random" type="button"><span aria-hidden="true">✦</span> Generate Random Cryptid</button>
+      <button class="button secondary" id="customize" type="button" aria-expanded="false" aria-controls="customizer"><span aria-hidden="true">✦</span> Customize</button>
+    </div>
+    <noscript><p class="fallback">Enable JavaScript to open the registry. Everything runs in your browser.</p></noscript>
+    <form id="customizer" hidden>
+      <fieldset>
+        <legend>Specimen configuration</legend>
+        <div class="fields" id="fields"></div>
+        <div class="slider"><label for="mischief">Mischief level</label><output id="level" for="mischief">5 / 10</output>
+          <input type="range" id="mischief" name="mischief" min="1" max="10" value="5" aria-describedby="level">
+        </div>
+      </fieldset>
+      <p id="form-error" class="fallback" role="alert" hidden>Select an available value for each field and try again.</p>
+      <div class="form-actions">
+        <button class="button primary" type="submit">Classify Specimen</button>
+        <button class="button secondary" id="reset" type="button">Reset Controls</button>
+      </div>
+    </form>
+
+    <article class="book" id="dossier" aria-labelledby="name" tabindex="-1">
+      <figure class="illustration">
+        <div class="plate-header"><span>Field illustration</span><span id="plate-index">Plate I</span></div>
+        <div class="artwork" id="artwork" data-layout="0" data-habitat="0" data-omen="2">
+          <div class="astrolabe" aria-hidden="true"><i>✧</i><i>✦</i><i>✧</i></div>
+          <img class="creature" id="creature" src="./assets/hoof-1.webp" alt="" fetchpriority="high" width="600" height="600">
+          <div class="evidence"><img id="charm" src="./assets/bell.webp" alt="" width="144" height="144"><span>Object of interest</span></div>
+          <span class="moon" aria-hidden="true">☾</span>
+          <span class="flake" aria-hidden="true">❄</span>
+          <p id="art-error" class="fallback" hidden>The field illustration is unavailable. Try another visual.</p>
+        </div>
+        <figcaption id="visual-description"></figcaption>
+        <button class="button ink" id="reroll" type="button"><span aria-hidden="true">⟳</span> Regenerate Visual</button>
+      </figure>
+      <section class="file">
+        <div class="file-header"><p id="case-number"></p><span class="stamp">Classified</span></div>
+        <h2 id="name" tabindex="-1"></h2>
+        <p class="latin" id="classification"></p>
+        <dl class="stats">
+          <div><dt id="threat-label">Threat rating</dt><dd><strong id="threat-score">5 / 10</strong><meter id="threat" aria-labelledby="threat-label" min="0" max="10" value="5"></meter><span id="danger"></span></dd></div>
+          <div><dt id="mischief-label">Mischief rating</dt><dd><strong id="mischief-score">5 / 10</strong><meter id="mischief-meter" aria-labelledby="mischief-label" min="0" max="10" value="5"></meter><span id="misbehavior"></span></dd></div>
+        </dl>
+        <dl class="facts">
+          <div><dt>Habitat</dt><dd id="habitat"></dd></div>
+          <div><dt>Supernatural ability</dt><dd id="power"></dd></div>
+          <div><dt>Winter omen</dt><dd id="omen"></dd></div>
+          <div><dt>Signature trace</dt><dd id="trace"></dd></div>
+        </dl>
+        <section class="entry"><h3>Field observations</h3><p id="lore"></p></section>
+        <section class="entry"><h3>Eyewitness account</h3><blockquote id="witness"></blockquote></section>
+        <section class="entry"><h3>Containment procedures</h3><p id="protocol"></p></section>
+        <div class="report-actions">
+          <button class="button ink" id="download" type="button">↓ Download Report</button>
+          <button class="button ink" id="print" type="button">Print / Save PDF</button>
+        </div>
+      </section>
+    </article>
+    <p id="status" class="sr-only" role="status" aria-atomic="true"></p>
+  </main>
+  <footer><div aria-hidden="true">❧ ✦ ❧</div><p>North Pole Archives · Fictional holiday folklore</p></footer>
+</body>
+</html>
